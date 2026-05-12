@@ -50,3 +50,4 @@
 
 ## Contact
 - GitHub: https://github.com/Ito-hub0701
+📧 Email: 0701yururu@gmail.com  
